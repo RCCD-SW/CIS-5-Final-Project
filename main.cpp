@@ -1,9 +1,16 @@
-// CIS 5 Week 15
-// No new program. Keep building the Week 14 capstone.
-// Starters: RCCD-SW/CIS-5-Week-14-Lab and RCCD-SW/CIS-5-Week-14-Homework.
+// Final · your program. Not battle-demo.cpp.
+// CIS 5 · your name:
+//
+// One program that uses the semester:
+// variables, if/else, a loop, functions, an array,
+// a pointer, a reference, string, a struct,
+// iostream, iomanip (setw), and fstream or cctype or rand.
+// No class. No vector. The idea is yours. You do not turn in the battle demo.
 
 #include <iostream>
+#include <string>
+
 int main() {
-  std::cout << "Week 15 is still the Week 14 capstone. Demo day is week 16.\n";
+  std::cout << "Start your final here. This is not the battle demo.\n";
   return 0;
 }
