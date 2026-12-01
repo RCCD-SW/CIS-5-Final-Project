@@ -1,45 +1,59 @@
-# Final · The whole semester
+# CIS 5 Final Project
 
-**Week 15 · Formatting and libraries**  
-**Theme:** One program that uses everything from the course  
-**Type:** The final. You start it this week. You submit it in Week 16.
+CIS 5 (Programming Concepts and Methodology I), Moreno Valley College, Fall 2026.
 
-**Due:** Monday, December 14, 2026, at 11:59 PM Pacific Time, in the Week 16 Canvas assignment called Final. Nothing is due in Week 15 for this project.
+## Overview
 
-## Demo video (required)
-
-Paste a Google Drive or YouTube link to a short video of you running this program. Show your editor or Codespaces, scroll through your code, and run it.
-
-Work without a working video link is incomplete.
-
-**Your demo:** _add your link here_
-
-## What to build
-
-One program that uses what you learned this term. The idea is yours. It does not have to be the battle demo in `battle-demo.cpp`. I will run that file in class. You do not turn it in. You should be able to explain it: a variable, a conditional, a pointer, a reference, a struct, a `cout`, and the input.
-
-Your program can be a report, a small menu, a quiz, or something else that fits the list below.
+This assignment is a cumulative C++ program that uses the skills taught throughout the course. You may choose the scenario for your program. A report, a menu-driven utility, or a quiz are all acceptable, provided the requirements below are met.
 
 ## Requirements
 
-Your program has to use all of these:
+Your program must use all of the following:
 
-- Variables, and control flow: `if`, `else`, and a loop
+- Variables and control flow, including `if`, `else`, and a loop
 - Functions
 - At least one array
 - A pointer and a reference
 - `std::string` and a struct
 - `iostream`: `cout`, and `cin` or `getline`
-- `iomanip`, including `setw`, so a report or table lines up
-- One more library from Week 15: `fstream`, `cctype`, or `rand`
+- `iomanip`, including `setw`, so that a report or table lines up
+- One additional library introduced in Week 15: `fstream`, `cctype`, or `rand`
 
-Do not use a class, a `vector`, or images. Do not add a topic we did not cover in class.
+The following are not allowed:
 
-In the README, write a short explanation in your own words. Say what the program does, which tools from class it uses, and paste a run you actually got.
+- Classes
+- The `vector` container
+- Images
+- Topics that were not covered in class
 
-## Sample session
+## Getting Started
 
-Your program will look different. This is only the shape of a short run and the kind of write-up to put in the README.
+1. Open the starter repository at [https://github.com/RCCD-SW/CIS-5-Final-Project](https://github.com/RCCD-SW/CIS-5-Final-Project). Click **Use this template**, or **Fork**, to create a repository under your own GitHub account. The repository must be public so that the instructor can open it.
+2. Clone your repository, or open it in GitHub Codespaces, Visual Studio 2022, Replit, or a campus lab machine.
+3. Write your program in `main.cpp`. The starter file compiles as written. Add your name in the comment at the top and develop your program in that file.
+4. Compile and run your program:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -o final main.cpp && ./final
+```
+
+To compile and run the in-class example:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -o battle-demo battle-demo.cpp && ./battle-demo
+```
+
+In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugger**.
+
+## Example Program
+
+`battle-demo.cpp` is an in-class example. Compile and run it, and be prepared to explain how it uses a variable, a conditional, a pointer, a reference, a struct, `cout`, and input. Submit your own program, written in `main.cpp`.
+
+## README Write-Up
+
+In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
+
+The sample session below is only an illustration of format. Your program will differ.
 
 ```
 Name: Ada Lee
@@ -56,61 +70,33 @@ Cy         64.2
 Wrote report.txt
 ```
 
-Write-up example:
+Example write-up:
 
 ```
 This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
 ```
 
-## Starter
+## Demo Video
 
-`main.cpp` is your program. It compiles as written. Put your name in the comment at the top and build from there.
+Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-`battle-demo.cpp` is the in-class example. Compile and run it so you can read it, then write your own program in `main.cpp`.
+**Demo video link:** _add your link here_
 
-## Environment
+## Submission
 
-VS 2022 · **GitHub Codespaces** · Replit · library machines
+Submit two links in the Canvas Week 16 assignment titled **Final**: the URL of your GitHub repository, and the link to your demo video. The assignment is due Monday, December 14, 2026, at 11:59 PM Pacific Time. No submission is required in Week 15 for this project. Weekly discussions follow their usual schedule and are not part of this Canvas assignment.
 
-## Deliverables
+## Grading
 
-1. A GitHub repo the class can open (this one, after you fork it)
-2. A README with your short explanation and a run you actually got
-3. A short demo video on Google Drive or YouTube (your tool, your code, and a real run)
-4. Both links submitted in the Week 16 Canvas assignment called Final
+The final is worth 100 points: 50 points for the code and 50 points for the video.
 
-## Scope
-
-No classes or inheritance. No GUI. No `vector`. The scenario is yours, as long as the required tools are in the program.
-
-## Integrity
-
-- AI = tutor, not ghostwriter
-- Fake ownership → zero
-- Due: Monday, December 14, 2026, at 11:59 PM Pacific Time, in Week 16
-- The weekly discussions stay on their usual Friday / Sunday schedule. They are not part of this Canvas submission.
-- Late: course policy (−10%/day unless stated otherwise)
-
-## Rubric (100)
-
-| Criterion | Pts |
-|-----------|----:|
-| Code submitted that does the work | 50 |
+| Criterion | Points |
+|-----------|-------:|
+| Code that meets the requirements | 50 |
 | Video explanation | 50 |
 
-## Getting started
+A missing program, video, or repository earns a score of 0. A video with no audio is capped at 20 of the 50 video points. Late work loses 10 percent per day.
 
-1. Fork this repo on GitHub.
-2. Clone your fork.
-3. Compile and run your starter, then the demo:
+## Academic Integrity
 
-```bash
-g++ -std=c++17 -Wall -Wextra -o final main.cpp && ./final
-g++ -std=c++17 -Wall -Wextra -o battle-demo battle-demo.cpp && ./battle-demo
-```
-
-On Windows (Visual Studio), open the `.cpp` file and use **Local Windows Debugger**.
-
-4. Write your program in `main.cpp`. Keep `battle-demo.cpp` as the example.
-5. Record a short demo that shows your tool, your code, and a real run. Host it on Google Drive or YouTube, and paste the link in the **Demo video** section above.
-6. In Week 16, submit your repo URL and your video link on the Canvas assignment called Final.
+You may use artificial intelligence tools as a study aid. The program and the written explanation must be your own work. Work that you cannot explain will receive a zero.

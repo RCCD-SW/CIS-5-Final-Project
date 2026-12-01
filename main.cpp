@@ -1,16 +1,18 @@
-// Final · your program. Not battle-demo.cpp.
-// CIS 5 · your name:
+// CIS 5 Final Project
+// Programming Concepts and Methodology I
+// Moreno Valley College, Fall 2026
+// Student name:
 //
-// One program that uses the semester:
-// variables, if/else, a loop, functions, an array,
-// a pointer, a reference, string, a struct,
-// iostream, iomanip (setw), and fstream or cctype or rand.
-// No class. No vector. The idea is yours. You do not turn in the battle demo.
+// Write your program in this file. Your program must use variables,
+// if/else, a loop, functions, at least one array, a pointer, a
+// reference, std::string, a struct, iostream, iomanip (including setw),
+// and one additional library from Week 15: fstream, cctype, or rand.
+// Classes, the vector container, and images are not allowed.
 
 #include <iostream>
 #include <string>
 
 int main() {
-  std::cout << "Start your final here. This is not the battle demo.\n";
+  std::cout << "CIS 5 Final Project\n";
   return 0;
 }

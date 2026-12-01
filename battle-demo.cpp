@@ -1,6 +1,5 @@
 // battle-demo.cpp
-// CIS 5 Week 15 in-class demo. I'll run this in class - you don't turn it in.
-// Made-up creatures for class. No images, no classes, no vectors.
+// CIS 5 in-class example. This program is demonstrated in class and is not submitted.
 // Types: 0 = flame, 1 = tide, 2 = grove. A skill with type -1 has no element.
 
 #include <cctype>
